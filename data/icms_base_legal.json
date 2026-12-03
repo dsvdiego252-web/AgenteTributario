@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "number": "55/2026",
+      "title": "Altera a Portaria CAT 102/18, de 14 de novembro de 2018, e a Portaria SRE 28/25, de 30 de maio de 2025.",
+      "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-55-de-2026.aspx",
+      "date": "2026-12-01",
+      "source": "SEFAZ-SP (legislação oficial)",
+      "summary": "",
+      "sectors": [
+        "Outros"
+      ]
+    },
+    {
       "number": "54/2026",
       "title": "Revoga dispositivos da Portaria CAT 68/19, de 13 de dezembro de 2019, e as Portarias SRE 12/26, de 24 de março de 2026, e 32/26, de 26 de junho de 2026, e dá outras providências.",
       "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-54-de-2026.aspx",
@@ -4474,5 +4485,5 @@
     }
   ],
   "backfill_complete": true,
-  "last_updated": "2026-12-02T06:53:19+00:00"
+  "last_updated": "2026-12-03T11:33:40+00:00"
 }
