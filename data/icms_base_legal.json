@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "number": "56/2026",
+      "title": "Altera a Portaria CAT 125/11, de 9 de setembro de 2011, que institui o Sistema Ambiente de Pagamentos e o Documento de Arrecadação de Receitas Estaduais - DARE-SP.",
+      "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-56-de-2026.aspx",
+      "date": "2026-12-02",
+      "source": "SEFAZ-SP (legislação oficial)",
+      "summary": "",
+      "sectors": [
+        "Outros"
+      ]
+    },
+    {
       "number": "55/2026",
       "title": "Altera a Portaria CAT 102/18, de 14 de novembro de 2018, e a Portaria SRE 28/25, de 30 de maio de 2025.",
       "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-55-de-2026.aspx",
@@ -4485,5 +4496,5 @@
     }
   ],
   "backfill_complete": true,
-  "last_updated": "2026-12-03T11:33:40+00:00"
+  "last_updated": "2026-12-04T17:56:34+00:00"
 }
