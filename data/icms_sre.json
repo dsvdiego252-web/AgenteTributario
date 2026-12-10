@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "number": "57/2026",
+      "title": "Altera a Portaria SRE 91/25, de 12 de dezembro de 2025, que fixa valor mínimo para o cálculo do ICMS nas operações com revestimento cerâmico classificado como “Extra” ou “Tipo A”.",
+      "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-57-de-2026.aspx",
+      "date": "2026-12-02",
+      "source": "SEFAZ-SP (legislação oficial)",
+      "summary": "",
+      "sectors": [
+        "Outros"
+      ]
+    },
+    {
       "number": "56/2026",
       "title": "Altera a Portaria CAT 125/11, de 9 de setembro de 2011, que institui o Sistema Ambiente de Pagamentos e o Documento de Arrecadação de Receitas Estaduais - DARE-SP.",
       "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-56-de-2026.aspx",
@@ -1060,5 +1071,5 @@
       "summary": "Aprimora a norma que rege as operações logísticas de empresas de comércio eletrônico para fins de ICMS em São Paulo."
     }
   ],
-  "last_updated": "2026-12-08T21:21:24+00:00"
+  "last_updated": "2026-12-10T00:04:15+00:00"
 }
