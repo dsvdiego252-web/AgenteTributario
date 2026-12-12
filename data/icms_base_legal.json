@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "number": "58/2026",
+      "title": "Altera a Portaria CAT 35/17, de 26 de maio de 2017, que dispõe sobre a opção por crédito outorgado em substituição ao aproveitamento de demais créditos nas operações com produtos têxteis.",
+      "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-58-de-2026.aspx",
+      "date": "2026-12-08",
+      "source": "SEFAZ-SP (legislação oficial)",
+      "summary": "",
+      "sectors": [
+        "Outros"
+      ]
+    },
+    {
       "number": "57/2026",
       "title": "Altera a Portaria SRE 91/25, de 12 de dezembro de 2025, que fixa valor mínimo para o cálculo do ICMS nas operações com revestimento cerâmico classificado como “Extra” ou “Tipo A”.",
       "link": "https://legislacao.fazenda.sp.gov.br/Paginas/Portaria-SRE-57-de-2026.aspx",
@@ -4507,5 +4518,5 @@
     }
   ],
   "backfill_complete": true,
-  "last_updated": "2026-12-11T02:36:14+00:00"
+  "last_updated": "2026-12-12T02:27:29+00:00"
 }
